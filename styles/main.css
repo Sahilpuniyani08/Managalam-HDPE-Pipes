@@ -1,0 +1,22 @@
+@import url("./reset.css");
+@import url("./variables.css");
+@import url("./base.css");
+@import url("./typography.css");
+@import url("./utilities.css");
+
+@import url("./sections/header.css");
+@import url("./sections/hero.css");
+@import url("./sections/trusted-brands.css");
+@import url("./sections/specifications.css");
+@import url("./sections/features.css");
+@import url("./sections/faq.css");
+@import url("./sections/industries.css");
+@import url("./sections/process.css");
+@import url("./sections/testimonials.css");
+@import url("./sections/portfolio.css");
+@import url("./sections/resources.css");
+@import url("./sections/contact-cta.css");
+@import url("./sections/footer.css");
+@import url("./sections/modal.css");
+
+@import url("./responsive.css");

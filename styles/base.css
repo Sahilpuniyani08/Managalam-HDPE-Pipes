@@ -1,0 +1,46 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+
+  background-color: var(--color-background);
+
+  background-image: url("../assets/images/noise.png");
+
+  background-repeat: repeat;
+
+  background-size: 180px;
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font: inherit;
+
+  cursor: pointer;
+
+  appearance: none;
+}
+
+ul {
+  list-style: none;
+}

@@ -1,0 +1,162 @@
+.specifications {
+  background-color: var(--color-secondary);
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+.specifications-header {
+  margin-bottom: 48px;
+}
+
+.specifications-header h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+.specifications-header p {
+  max-width: 620px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.specifications-table-wrapper {
+  overflow-x: auto;
+}
+
+.specifications-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  overflow: hidden;
+
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.specifications-table thead {
+  background: var(--color-gray-700);
+}
+
+.specifications-table th {
+  padding: 18px 22px;
+
+  text-align: left;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+}
+
+.specifications-table td {
+  padding: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.specifications-table td:first-child {
+  width: 40%;
+
+  color: white;
+  font-weight: 500;
+}
+
+.country-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.country-cell img {
+  width: 18px;
+  height: 18px;
+
+  object-fit: contain;
+}
+
+.specifications-action {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 48px;
+}
+
+.download-btn {
+  height: 56px;
+  padding-inline: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border-radius: 12px;
+
+  background: transparent;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.download-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.download-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 800px) {
+  .specifications-header {
+    margin-bottom: 36px;
+  }
+
+  .specifications-table td,
+  .specifications-table th {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .specifications-header h2 {
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .specifications-header p {
+    font-size: 15px;
+  }
+
+  .specifications-table th,
+  .specifications-table td {
+    padding: 16px 14px;
+
+    font-size: 13px;
+  }
+
+  .download-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
